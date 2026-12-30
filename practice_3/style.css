@@ -1,0 +1,170 @@
+@font-face {
+  font-family: "B Nazanin";
+  src: url("fonts/BNazanin.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f1f3f6;
+  font-family: "B Nazanin", Tahoma, sans-serif;
+  color: #1f2937;
+}
+
+.login-container {
+  width: 350px;
+  text-align: center;
+}
+
+.login-icon {
+  width: 68px;
+  height: 68px;
+}
+
+.login-header h1 {
+  margin: 10px 0 4px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.login-header p {
+  margin: 0 0 22px;
+  font-size: 17px;
+  color: #4b7bd1;
+}
+
+.login-box {
+  width: 350px;
+  padding: 25px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  text-align: right;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: 17px;
+  font-weight: bold;
+  color: #374151;
+}
+
+.form-group input {
+  width: 100%;
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background-color: #ffffff;
+  font-family: inherit;
+  font-size: 16px;
+  color: #1f2937;
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+.form-group input:focus {
+  border-color: #2563eb;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  font-size: 15px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4b5563;
+  cursor: pointer;
+}
+
+.remember input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.options a,
+.signup-text a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.options a:hover,
+.signup-text a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  height: 46px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2563eb;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 19px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-button:hover {
+  background-color: #1d4ed8;
+}
+
+.signup-text {
+  margin: 18px 0 0;
+  text-align: center;
+  font-size: 15px;
+  color: #6b7280;
+}
+
+@media (max-width: 380px) {
+  .login-container {
+    width: 90%;
+  }
+
+  .login-box {
+    width: 100%;
+  }
+
+  .login-icon {
+    width: 60px;
+    height: 60px;
+  }
+
+  .login-header p {
+    margin-bottom: 18px;
+    font-size: 16px;
+  }
+
+  .signup-text {
+    margin-top: 15px;
+  }
+}
